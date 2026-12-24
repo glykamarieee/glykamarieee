@@ -48,9 +48,10 @@
 | **Frontend** | HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Motion, GSAP |
 | **Mobile** | Kotlin, React Native, Expo, Jetpack Compose, Wear OS, Material 3 |
 | **Backend** | Python, C#, Node.js, PHP, Java, Deno, FastAPI, Laravel, ASP.NET Core |
-| **Data and AI** | PostgreSQL, Supabase, MySQL, Cloud Firestore, scikit-learn, NumPy, Gemini API |
+| **Data** | PostgreSQL, Supabase, MySQL, Cloud Firestore |
+| **AI** | Claude, Claude Code, OpenAI, Gemini API, MCP, prompt engineering, scikit-learn, NumPy |
 | **Devices and maps** | C++, C, ESP32, Mapbox, Google Maps, Leaflet |
-| **Tools** | VS Code, Git, GitHub, Docker, Vercel, Render, XAMPP, Claude Code |
+| **Tools** | VS Code, Git, GitHub, Docker, Vercel, Render, XAMPP |
 | **Design** | Figma, Canva, Photoshop, Lightroom, Blender |
 | **Video** | Premiere Pro, DaVinci Resolve, CapCut, color grading, sound design |
 | **Filming** | Cinematic framing, composition, camera movement, B-roll, phone filming |
