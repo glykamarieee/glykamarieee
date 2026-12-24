@@ -4,32 +4,37 @@
 
 <p align="center"><a href="https://glykamarie.com/?app=finder"><img src="assets/dock/finder.webp" width="7.6%" alt="Finder" title="Finder" /></a><a href="https://glykamarie.com/?app=safari"><img src="assets/dock/safari.webp" width="7.6%" alt="Safari" title="Safari" /></a><a href="https://glykamarie.com/?app=messages"><img src="assets/dock/messages.webp" width="7.6%" alt="Messages" title="Messages" /></a><a href="https://glykamarie.com/?app=mail"><img src="assets/dock/mail.webp" width="7.6%" alt="Mail" title="Mail" /></a><a href="https://glykamarie.com/?app=findmy"><img src="assets/dock/findmy.webp" width="7.6%" alt="Find My" title="Find My" /></a><a href="https://glykamarie.com/?app=photos"><img src="assets/dock/photos.webp" width="7.6%" alt="Photos" title="Photos" /></a><a href="https://glykamarie.com/?app=contacts"><img src="assets/dock/contacts.webp" width="7.6%" alt="Contacts" title="Contacts" /></a><a href="https://glykamarie.com/?app=notes"><img src="assets/dock/notes.webp" width="7.6%" alt="Notes" title="Notes" /></a><a href="https://glykamarie.com/?app=appstore"><img src="assets/dock/appstore.webp" width="7.6%" alt="App Store" title="App Store" /></a><a href="https://glykamarie.com/?app=activity"><img src="assets/dock/activity.webp" width="7.6%" alt="Activity" title="Activity" /></a><a href="https://glykamarie.com/?app=terminal"><img src="assets/dock/terminal.webp" width="7.6%" alt="Terminal" title="Terminal" /></a><a href="https://glykamarie.com/?app=vscode"><img src="assets/dock/vscode.webp" width="7.6%" alt="VS Code" title="VS Code" /></a></p>
 
-<p align="center">Click an app. It opens in <a href="https://glykamarie.com">my portfolio</a>.</p>
-
 <br />
 
-I'm Glyka Marie Amahan, a software developer and video editor in Cebu, Philippines. I build the product, then cut the film that introduces it.
+<a href="https://glykamarie.com/?app=messages"><picture><source media="(max-width: 640px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/chat/dark-small-still.webp" /><source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="assets/chat/light-small-still.webp" /><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/chat/dark-small.webp" /><source media="(max-width: 640px)" srcset="assets/chat/light-small.webp" /><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/chat/dark-still.webp" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/chat/light-still.webp" /><source media="(prefers-color-scheme: dark)" srcset="assets/chat/dark.webp" /><img src="assets/chat/light.webp" width="100%" alt="A chat. Hi! Who made this? I'm Glyka Marie Amahan, a software developer and video editor in Cebu, Philippines. I build the product, then cut the film that introduces it. Can I look around? Please do. Click any app above, it opens in my portfolio." /></picture></a>
 
 ## Projects
 
-<p align="center">
-  <a href="https://glykamarie.com/?app=safari&project=safetrack"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/film/safetrack-still.webp" /><img src="assets/film/safetrack.webp" width="412" alt="SafeTrack: a child walks home from school while the map follows" /></picture></a>
-  <a href="https://glykamarie.com/?app=safari&project=safetrack-watch"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/film/watch-still.webp" /><img src="assets/film/watch.webp" width="412" alt="SafeTrack Watch: the SOS button is held, counts down and sends" /></picture></a>
-  <a href="https://glykamarie.com/?app=safari&project=nuu"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/film/nuu-still.webp" /><img src="assets/film/nuu.webp" width="412" alt="NÚU Cafe: scrolling walks you through the cafe" /></picture></a>
-  <a href="https://glykamarie.com/?app=safari&project=restocksense"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/film/restocksense-still.webp" /><img src="assets/film/restocksense.webp" width="412" alt="RestockSense: the soap runs low, asks for a refill, and is filled again" /></picture></a>
-</p>
+<a href="https://glykamarie.com/?app=safari&project=safetrack"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/film/safetrack-still.webp" /><img src="assets/film/safetrack.webp" width="424" align="left" alt="SafeTrack: a child walks home from school while the map follows" /></picture></a>
+<a href="https://glykamarie.com/?app=safari&project=safetrack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/safetrack-dark.webp" /><img src="assets/cards/safetrack-light.webp" width="392" alt="SafeTrack: child-safety tracking for families. Capstone team, 2026. Built with React Native, Expo, TypeScript, Supabase, PostgreSQL, Python, FastAPI and Mapbox" /></picture></a>
+<p>&nbsp;<a href="https://drive.google.com/uc?export=download&id=1GFPGvlWtFbDtqjNg6R331e-A_YALuTD6"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/android-dark.webp" /><img src="assets/buttons/android-light.webp" width="157" alt="Get SafeTrack for Android" /></picture></a> <a href="https://github.com/glykamarieee/SafeTrack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/code-dark.webp" /><img src="assets/buttons/code-light.webp" width="149" alt="Read the code of SafeTrack" /></picture></a></p>
+<br clear="all" />
 
-**SafeTrack**<br />
-Child-safety tracking for families. [Code](https://github.com/glykamarieee/SafeTrack)
+<br />
 
-**SafeTrack Watch**<br />
-The same safety, on a child's wrist. [Code](https://github.com/glykamarieee/SafeTrack-Wear-Os)
+<a href="https://glykamarie.com/?app=safari&project=safetrack-watch"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/film/watch-still.webp" /><img src="assets/film/watch.webp" width="424" align="left" alt="SafeTrack Watch: the SOS button is held, counts down and sends" /></picture></a>
+<a href="https://glykamarie.com/?app=safari&project=safetrack-watch"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/safetrack-watch-dark.webp" /><img src="assets/cards/safetrack-watch-light.webp" width="392" alt="SafeTrack Watch: a smartwatch app that lets a child call for help. Capstone team, 2026. Built with Kotlin, Jetpack Compose, Wear OS, Material 3 and Supabase" /></picture></a>
+<p>&nbsp;<a href="https://drive.google.com/uc?export=download&id=1e_hvI4iqqazq44hSlgwvfo5kWxMRPLO9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/wear-dark.webp" /><img src="assets/buttons/wear-light.webp" width="162" alt="Get SafeTrack for Wear OS" /></picture></a> <a href="https://github.com/glykamarieee/SafeTrack-Wear-Os"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/code-dark.webp" /><img src="assets/buttons/code-light.webp" width="149" alt="Read the code of SafeTrack Watch" /></picture></a></p>
+<br clear="all" />
 
-**NÚU Cafe**<br />
-A cafe website you walk into (design concept). [Live](https://nuu-cafe.vercel.app) and [code](https://github.com/glykamarieee/nuu)
+<br />
 
-**RestockSense**<br />
-Soap dispensers that say when they need a refill. [Live](https://restocksense.onrender.com) and [code](https://github.com/glykamarieee/RestockSense)
+<a href="https://glykamarie.com/?app=safari&project=nuu"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/film/nuu-still.webp" /><img src="assets/film/nuu.webp" width="424" align="left" alt="NÚU Cafe: scrolling walks you through the cafe" /></picture></a>
+<a href="https://glykamarie.com/?app=safari&project=nuu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/nuu-dark.webp" /><img src="assets/cards/nuu-light.webp" width="392" alt="NÚU Cafe: a cafe website you walk into, a design concept from 2026. Built with Next.js, React, TypeScript, Tailwind CSS, Blender and Python" /></picture></a>
+<p>&nbsp;<a href="https://nuu-cafe.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/live-dark.webp" /><img src="assets/buttons/live-light.webp" width="143" alt="Open the NÚU Cafe site" /></picture></a> <a href="https://github.com/glykamarieee/nuu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/code-dark.webp" /><img src="assets/buttons/code-light.webp" width="149" alt="Read the code of NÚU Cafe" /></picture></a></p>
+<br clear="all" />
+
+<br />
+
+<a href="https://glykamarie.com/?app=safari&project=restocksense"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/film/restocksense-still.webp" /><img src="assets/film/restocksense.webp" width="424" align="left" alt="RestockSense: the soap runs low, asks for a refill, and is filled again" /></picture></a>
+<a href="https://glykamarie.com/?app=safari&project=restocksense"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/restocksense-dark.webp" /><img src="assets/cards/restocksense-light.webp" width="392" alt="RestockSense: soap dispensers that say when they need a refill. Team of two, 2026. Built with JavaScript, Node.js, HTML, CSS, C++, ESP32, Supabase and Render" /></picture></a>
+<p>&nbsp;<a href="https://restocksense.onrender.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/live-dark.webp" /><img src="assets/buttons/live-light.webp" width="143" alt="Open the RestockSense site" /></picture></a> <a href="https://github.com/glykamarieee/RestockSense"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/code-dark.webp" /><img src="assets/buttons/code-light.webp" width="149" alt="Read the code of RestockSense" /></picture></a></p>
+<br clear="all" />
 
 ## Skills
 
