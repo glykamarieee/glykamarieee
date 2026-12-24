@@ -19,12 +19,17 @@ I'm Glyka Marie Amahan, a software developer and video editor in Cebu, Philippin
   <a href="https://gma-portfolio.vercel.app/?app=safari&project=restocksense"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/film/restocksense-still.webp" /><img src="assets/film/restocksense.webp" width="412" alt="RestockSense: the soap runs low, asks for a refill, and is filled again" /></picture></a>
 </p>
 
-| | | |
-| --- | --- | --- |
-| **SafeTrack** | Child-safety tracking for families | [Code](https://github.com/glykamarieee/SafeTrack) |
-| **SafeTrack Watch** | The same safety, on a child's wrist | [Code](https://github.com/glykamarieee/SafeTrack-Wear-Os) |
-| **NÚU Cafe** | A cafe website you walk into (design concept) | [Live](https://nuu-cafe.vercel.app) and [code](https://github.com/glykamarieee/nuu) |
-| **RestockSense** | Soap dispensers that say when they need a refill | [Live](https://restocksense.onrender.com) and [code](https://github.com/glykamarieee/RestockSense) |
+**SafeTrack**<br />
+Child-safety tracking for families. [Code](https://github.com/glykamarieee/SafeTrack)
+
+**SafeTrack Watch**<br />
+The same safety, on a child's wrist. [Code](https://github.com/glykamarieee/SafeTrack-Wear-Os)
+
+**NÚU Cafe**<br />
+A cafe website you walk into (design concept). [Live](https://nuu-cafe.vercel.app) and [code](https://github.com/glykamarieee/nuu)
+
+**RestockSense**<br />
+Soap dispensers that say when they need a refill. [Live](https://restocksense.onrender.com) and [code](https://github.com/glykamarieee/RestockSense)
 
 ## Skills
 
