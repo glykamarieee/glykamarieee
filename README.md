@@ -28,6 +28,10 @@ I'm a software developer and video editor in Cebu, Philippines. I can build your
 
 [Case study](https://gma-portfolio.vercel.app/?app=safari&project=safetrack-watch) | [Code](https://github.com/glykamarieee/SafeTrack-Wear-Os)
 
+<a href="https://gma-portfolio.vercel.app/?app=safari&project=nuu"><img src="assets/nuu.webp" width="100%" alt="NÚU Cafe: walk into a bamboo hall and fill your own tray" /></a>
+
+[Case study](https://gma-portfolio.vercel.app/?app=safari&project=nuu) | [Live site](https://nuu-cafe.vercel.app) | [Code](https://github.com/glykamarieee/nuu)
+
 <a href="https://gma-portfolio.vercel.app/?app=safari&project=restocksense"><img src="assets/restocksense.webp" width="100%" alt="RestockSense: soap dispensers that say when they need a refill" /></a>
 
 [Case study](https://gma-portfolio.vercel.app/?app=safari&project=restocksense) | [Live site](https://restocksense.onrender.com) | [Code](https://github.com/glykamarieee/RestockSense)
