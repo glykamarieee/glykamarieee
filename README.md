@@ -68,6 +68,13 @@ Every building is a day. This window is photographed again every hour.
 
 <a href="https://glykamarie.com/?app=contacts"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/film/contacts-dark-still.webp" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/film/contacts-light-still.webp" /><source media="(prefers-color-scheme: dark)" srcset="assets/film/contacts-dark.webp" /><img src="assets/film/contacts-light.webp" width="100%" alt="The Contacts window of my portfolio: a slider moves between my code and my photo" /></picture></a>
 
-[Email](mailto:glykamarie05@gmail.com) &nbsp;&nbsp; [Call](https://glykamarie.com/?app=contacts) &nbsp;&nbsp; [Resume](https://glykamarie.com/resume.pdf) &nbsp;&nbsp; [Instagram](https://www.instagram.com/glykamarieee/) &nbsp;&nbsp; [Films](https://www.instagram.com/gloxonaquest/) &nbsp;&nbsp; [Facebook](https://www.facebook.com/glykamarieee)
+<p align="center">
+  <a href="mailto:glykamarie05@gmail.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/email-still.webp" /><img src="assets/contact/email.webp" width="256" alt="Email: write to me" /></picture></a>
+  <a href="https://glykamarie.com/?app=contacts"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/call-still.webp" /><img src="assets/contact/call.webp" width="256" alt="Call: my number is in Contacts" /></picture></a>
+  <a href="https://glykamarie.com/resume.pdf"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/resume-still.webp" /><img src="assets/contact/resume.webp" width="256" alt="Resume: read or print the PDF" /></picture></a>
+  <a href="https://www.instagram.com/glykamarieee/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/instagram-still.webp" /><img src="assets/contact/instagram.webp" width="256" alt="Instagram: @glykamarieee" /></picture></a>
+  <a href="https://www.instagram.com/gloxonaquest/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/films-still.webp" /><img src="assets/contact/films.webp" width="256" alt="Films: behind the camera, @gloxonaquest" /></picture></a>
+  <a href="https://www.facebook.com/glykamarieee"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/contact/facebook-still.webp" /><img src="assets/contact/facebook.webp" width="256" alt="Facebook: glykamarieee" /></picture></a>
+</p>
 
-<img alt="Profile views" src="https://komarev.com/ghpvc/?username=glykamarieee&label=Views&color=57606a&style=flat-square" height="20" />
+<p align="center"><img alt="Profile views" src="https://komarev.com/ghpvc/?username=glykamarieee&label=Profile+views&color=0a63e0&style=flat" height="22" /></p>
