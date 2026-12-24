@@ -1,30 +1,32 @@
 <!-- The town is redrawn every hour by .github/workflows/profile.yml. The films are 3D scenes made with my own project screens. -->
 
-<a href="https://gma-portfolio.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/film/hero-still.webp" /><img src="assets/film/hero.webp" width="100%" alt="GLYKA in giant mango-yellow letters, with my projects standing in front: SafeTrack on a phone and a watch, NÚU Cafe, RestockSense, and a clapperboard that reads Glyka Marie Amahan, Cebu. Software developer and video editor." /></picture></a>
+<a href="https://gma-portfolio.vercel.app"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/film/name-dark-still.webp" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/film/name-light-still.webp" /><source media="(prefers-color-scheme: dark)" srcset="assets/film/name-dark.webp" /><img src="assets/film/name-light.webp" width="100%" alt="GLYKA in white 3D letters. A mango-yellow text cursor blinks at the end, then turns into a play button." /></picture></a>
 
-I build the product, then cut the film that introduces it. You brief one person instead of two. I'm based in Cebu, Philippines, and available for projects.
+I'm Glyka Marie Amahan, a software developer and video editor in Cebu, Philippines. I build the product, then cut the film that introduces it.
 
-**[Walk around my portfolio](https://gma-portfolio.vercel.app)**. It works like a desktop, with windows you can open and move.
+**[Open my portfolio](https://gma-portfolio.vercel.app)**
 
-## Things I made
+<br />
+
+## Work
 
 <p align="center">
-  <a href="https://gma-portfolio.vercel.app/?app=safari&project=safetrack"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/film/safetrack-still.webp" /><img src="assets/film/safetrack.webp" width="412" alt="SafeTrack: shows parents where their child is. A pin moves through a small town in front of the app." /></picture></a>
-  <a href="https://gma-portfolio.vercel.app/?app=safari&project=safetrack-watch"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/film/watch-still.webp" /><img src="assets/film/watch.webp" width="412" alt="SafeTrack Watch: hold the button to call for help. The ring on the watch fills while ripples spread below it." /></picture></a>
-  <a href="https://gma-portfolio.vercel.app/?app=safari&project=nuu"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/film/nuu-still.webp" /><img src="assets/film/nuu.webp" width="412" alt="NÚU Cafe: a cafe website you walk into. A laptop between two bamboo columns plays the walk." /></picture></a>
-  <a href="https://gma-portfolio.vercel.app/?app=safari&project=restocksense"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/film/restocksense-still.webp" /><img src="assets/film/restocksense.webp" width="412" alt="RestockSense: soap that says when it needs a refill. The bottle empties and its light turns red." /></picture></a>
+  <a href="https://gma-portfolio.vercel.app/?app=safari&project=safetrack"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/film/m-safetrack-dark-still.webp" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/film/m-safetrack-light-still.webp" /><source media="(prefers-color-scheme: dark)" srcset="assets/film/m-safetrack-dark.webp" /><img src="assets/film/m-safetrack-light.webp" width="412" alt="SafeTrack on a phone: shows parents where their child is" /></picture></a>
+  <a href="https://gma-portfolio.vercel.app/?app=safari&project=safetrack-watch"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/film/m-watch-dark-still.webp" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/film/m-watch-light-still.webp" /><source media="(prefers-color-scheme: dark)" srcset="assets/film/m-watch-dark.webp" /><img src="assets/film/m-watch-light.webp" width="412" alt="SafeTrack Watch: hold the button to call for help" /></picture></a>
+  <a href="https://gma-portfolio.vercel.app/?app=safari&project=nuu"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/film/m-nuu-dark-still.webp" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/film/m-nuu-light-still.webp" /><source media="(prefers-color-scheme: dark)" srcset="assets/film/m-nuu-dark.webp" /><img src="assets/film/m-nuu-light.webp" width="412" alt="NÚU Cafe on a laptop: a cafe website you walk into" /></picture></a>
+  <a href="https://gma-portfolio.vercel.app/?app=safari&project=restocksense"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/film/m-restocksense-dark-still.webp" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/film/m-restocksense-light-still.webp" /><source media="(prefers-color-scheme: dark)" srcset="assets/film/m-restocksense-dark.webp" /><img src="assets/film/m-restocksense-light.webp" width="412" alt="RestockSense: a soap bottle that says when it needs a refill" /></picture></a>
 </p>
 
-| | See it | Read it |
-| --- | --- | --- |
-| **SafeTrack** | [Case study](https://gma-portfolio.vercel.app/?app=safari&project=safetrack) | [Code](https://github.com/glykamarieee/SafeTrack) |
-| **SafeTrack Watch** | [Case study](https://gma-portfolio.vercel.app/?app=safari&project=safetrack-watch) | [Code](https://github.com/glykamarieee/SafeTrack-Wear-Os) |
-| **NÚU Cafe**, a design concept | [Case study](https://gma-portfolio.vercel.app/?app=safari&project=nuu), [live site](https://nuu-cafe.vercel.app) | [Code](https://github.com/glykamarieee/nuu) |
-| **RestockSense** | [Case study](https://gma-portfolio.vercel.app/?app=safari&project=restocksense), [live site](https://restocksense.onrender.com) | [Code](https://github.com/glykamarieee/RestockSense) |
+**SafeTrack** [code](https://github.com/glykamarieee/SafeTrack)<br />
+**SafeTrack Watch** [code](https://github.com/glykamarieee/SafeTrack-Wear-Os)<br />
+**NÚU Cafe**, a design concept: [live site](https://nuu-cafe.vercel.app), [code](https://github.com/glykamarieee/nuu)<br />
+**RestockSense** [live site](https://restocksense.onrender.com), [code](https://github.com/glykamarieee/RestockSense)
 
-## What I type with
+<br />
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/film/keys-still.webp" /><img src="assets/film/keys.webp" width="100%" alt="A keyboard with one key for each tool I use, in rows for frontend, mobile, backend, data and AI, devices, tools, design, video, and what I am learning now" /></picture>
+## Tools
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.webp" /><img src="assets/tools-light.webp" width="100%" alt="Logos of the tools I use, one row each for frontend, mobile, backend, data and AI, devices, tools, design, video, and what I am learning now" /></picture>
 
 <details>
 <summary>The same list in words</summary>
@@ -44,20 +46,18 @@ I build the product, then cut the film that introduces it. You brief one person 
 
 </details>
 
-## The town my commits built
+<br />
 
-Each plot is one day. The more I did that day, the taller the building.
+## Commits
 
-<img src="https://raw.githubusercontent.com/glykamarieee/glykamarieee/output/city.svg" width="100%" alt="My last few months on GitHub drawn as a small town, with this year's contributions, commits and streaks" />
+Each plot is a day. The more I did that day, the taller the building.
 
-## Say hello
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/glykamarieee/glykamarieee/output/town-dark.svg" /><img src="https://raw.githubusercontent.com/glykamarieee/glykamarieee/output/town-light.svg" width="100%" alt="My last few months on GitHub drawn as a small town, with this year's contributions, commits and streaks" /></picture>
 
-<p align="center">
-  <a href="mailto:glykamarie05@gmail.com"><img src="assets/btn-email.webp" height="46" alt="Email me" /></a>
-  <a href="tel:+639950356689"><img src="assets/btn-call.webp" height="46" alt="Call me" /></a>
-  <a href="https://www.instagram.com/glykamarieee/"><img src="assets/btn-instagram.webp" height="46" alt="Instagram: @glykamarieee" /></a>
-  <a href="https://www.instagram.com/gloxonaquest/"><img src="assets/btn-films.webp" height="46" alt="My films on Instagram: @gloxonaquest" /></a>
-  <a href="https://www.facebook.com/glykamarieee"><img src="assets/btn-facebook.webp" height="46" alt="Facebook: glykamarieee" /></a>
-</p>
+<br />
 
-<p align="center"><img alt="Profile views" src="https://komarev.com/ghpvc/?username=glykamarieee&label=Views&color=57606a&style=flat-square" height="28" /></p>
+## Contact
+
+[Email](mailto:glykamarie05@gmail.com) &nbsp;&nbsp; [Call](https://gma-portfolio.vercel.app/?app=contacts) &nbsp;&nbsp; [Instagram](https://www.instagram.com/glykamarieee/) &nbsp;&nbsp; [Films](https://www.instagram.com/gloxonaquest/) &nbsp;&nbsp; [Facebook](https://www.facebook.com/glykamarieee)
+
+<img alt="Profile views" src="https://komarev.com/ghpvc/?username=glykamarieee&label=Views&color=57606a&style=flat-square" height="20" />
