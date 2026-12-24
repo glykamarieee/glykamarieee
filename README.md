@@ -3,15 +3,15 @@
 <a href="https://gma-portfolio.vercel.app"><img src="assets/hero.svg" width="100%" alt="Glyka Marie Amahan, software developer and video editor in Cebu, Philippines. A portrait that slides between typed code and a photo in front of the Cebu bridge." /></a>
 
 <p align="center">
-  <a href="https://gma-portfolio.vercel.app/?app=safari" title="Projects"><img src="assets/dock-safari.png" width="60" alt="Projects" /></a>
-  <a href="https://gma-portfolio.vercel.app/?app=vscode" title="My code"><img src="assets/dock-vs-code.png" width="60" alt="My code" /></a>
-  <a href="https://gma-portfolio.vercel.app/?app=photos" title="Photos"><img src="assets/dock-photos.png" width="60" alt="Photos" /></a>
-  <a href="https://gma-portfolio.vercel.app/?app=wallet" title="Certificates"><img src="assets/dock-wallet.png" width="60" alt="Certificates" /></a>
-  <a href="https://gma-portfolio.vercel.app/?app=appstore" title="Services"><img src="assets/dock-app-store.png" width="60" alt="Services" /></a>
-  <a href="https://gma-portfolio.vercel.app/?app=messages" title="Ask the assistant"><img src="assets/dock-messages.png" width="60" alt="Ask the assistant" /></a>
-  <a href="https://gma-portfolio.vercel.app/?app=terminal" title="Terminal"><img src="assets/dock-terminal.png" width="60" alt="Terminal" /></a>
-  <a href="https://gma-portfolio.vercel.app/?app=contacts" title="Contacts"><img src="assets/dock-contacts.png" width="60" alt="Contacts" /></a>
-  <a href="https://gma-portfolio.vercel.app/?app=mail" title="Write to me"><img src="assets/dock-mail.png" width="60" alt="Write to me" /></a>
+  <a href="https://gma-portfolio.vercel.app/?app=safari" title="Projects"><img src="assets/dock-safari.png?v=2" width="60" alt="Projects" /></a>
+  <a href="https://gma-portfolio.vercel.app/?app=vscode" title="My code"><img src="assets/dock-vs-code.png?v=2" width="60" alt="My code" /></a>
+  <a href="https://gma-portfolio.vercel.app/?app=photos" title="Photos"><img src="assets/dock-photos.png?v=2" width="60" alt="Photos" /></a>
+  <a href="https://gma-portfolio.vercel.app/?app=wallet" title="Certificates"><img src="assets/dock-wallet.png?v=2" width="60" alt="Certificates" /></a>
+  <a href="https://gma-portfolio.vercel.app/?app=appstore" title="Services"><img src="assets/dock-app-store.png?v=2" width="60" alt="Services" /></a>
+  <a href="https://gma-portfolio.vercel.app/?app=messages" title="Ask the assistant"><img src="assets/dock-messages.png?v=2" width="60" alt="Ask the assistant" /></a>
+  <a href="https://gma-portfolio.vercel.app/?app=terminal" title="Terminal"><img src="assets/dock-terminal.png?v=2" width="60" alt="Terminal" /></a>
+  <a href="https://gma-portfolio.vercel.app/?app=contacts" title="Contacts"><img src="assets/dock-contacts.png?v=2" width="60" alt="Contacts" /></a>
+  <a href="https://gma-portfolio.vercel.app/?app=mail" title="Write to me"><img src="assets/dock-mail.png?v=2" width="60" alt="Write to me" /></a>
 </p>
 
 <p align="center"><b><a href="https://gma-portfolio.vercel.app">Open my portfolio</a></b>. It works like a desktop, and each icon above opens a window in it.</p>
