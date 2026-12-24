@@ -1,48 +1,79 @@
-<!--
-  Images in assets/ come from scripts/build.py (edit its DATA section and re-run).
-  Activity and the snake are redrawn every hour by .github/workflows/profile.yml.
-  Every image has a light and a dark version; GitHub picks the one matching the viewer's theme.
--->
+<!-- The city is redrawn every hour by .github/workflows/profile.yml. The other pictures are in assets/. -->
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=708f8787" />
-  <img src="assets/hero-light.svg?v=8771dc91" width="100%" alt="Glyka Marie Amahan — developer, editor and videographer based in Cebu, Philippines. Available for projects." />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg?v=fbac3bb3" />
-  <img src="assets/about-light.svg?v=0b6c1227" width="100%" alt="About: I write the code, cut the film and frame the shot — so every scroll, edit and moment feels like a story worth staying for. Based in Cebu, Philippines. Currently learning After Effects, Blender and motion graphics." />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg?v=099ab917" />
-  <img src="assets/stack-light.svg?v=d1ccdb5a" width="100%" alt="Tech stack — Code: frontend (HTML & CSS, JavaScript, TypeScript, React, Tailwind CSS), backend (PHP, Laravel, Python), database (MySQL), languages (Java, C, C++). Cut: software (Premiere Pro, DaVinci Resolve, CapCut), techniques (color grading, sound design). Capture: cinematic framing, composition, camera movement, B-roll, phone filming. Tools: development (VS Code, Git, GitHub, XAMPP), design (Figma, Canva, Photoshop, Lightroom), workflow (Notion)." />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/glykamarieee/glykamarieee/output/analysis-dark.svg" />
-  <img src="https://raw.githubusercontent.com/glykamarieee/glykamarieee/output/analysis-light.svg" width="100%" alt="GitHub activity this year: contributions, commits, streaks and a contribution heatmap" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/glykamarieee/glykamarieee/output/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/glykamarieee/glykamarieee/output/snake-light.svg" width="100%" alt="Contribution snake eating the contribution graph" />
-</picture>
+<a href="https://gma-portfolio.vercel.app"><img src="assets/hero.svg" width="100%" alt="Glyka Marie Amahan, software developer and video editor in Cebu, Philippines. A portrait that slides between typed code and a photo in front of the Cebu bridge." /></a>
 
 <p align="center">
-  <!-- Contact, most important first: email, phone, then socials -->
-  <a href="mailto:glykamarie05@gmail.com"><img alt="Email: glykamarie05@gmail.com" src="https://img.shields.io/badge/glykamarie05%40gmail.com-0a0a0a?style=flat-square&logo=gmail&logoColor=white" height="28" /></a>
-  <a href="tel:+639950356689"><img alt="Phone: +63 995 035 6689" src="https://img.shields.io/badge/%2B63%20995%20035%206689-0a0a0a?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik02LjYgMTAuOGExNS4xIDE1LjEgMCAwIDAgNi42IDYuNmwyLjItMi4yYTEgMSAwIDAgMSAxLS4yNSAxMS40IDExLjQgMCAwIDAgMy42LjU3IDEgMSAwIDAgMSAxIDFWMjBhMSAxIDAgMCAxLTEgMUExNyAxNyAwIDAgMSAzIDRhMSAxIDAgMCAxIDEtMWgzLjVhMSAxIDAgMCAxIDEgMWMwIDEuMjUuMiAyLjQ1LjU3IDMuNTdhMSAxIDAgMCAxLS4yNSAxeiIvPjwvc3ZnPg%3D%3D" height="28" /></a>
-  <br />
-  <a href="https://www.instagram.com/glykamarieee/"><img alt="Instagram: @glykamarieee" src="https://img.shields.io/badge/%40glykamarieee-0a0a0a?style=flat-square&logo=instagram&logoColor=white" height="28" /></a>
-  <a href="https://www.instagram.com/gloxonaquest/"><img alt="Instagram: @gloxonaquest" src="https://img.shields.io/badge/%40gloxonaquest-0a0a0a?style=flat-square&logo=instagram&logoColor=white" height="28" /></a>
-  <a href="https://www.facebook.com/glykamarieee"><img alt="Facebook: glykamarieee" src="https://img.shields.io/badge/glykamarieee-0a0a0a?style=flat-square&logo=facebook&logoColor=white" height="28" /></a>
-  <br />
-  <img alt="Available for projects" src="https://img.shields.io/badge/Available_for_projects-c6ff3d?style=flat-square" height="28" />
-  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=glykamarieee&label=Views&color=0a0a0a&style=flat-square" height="28" />
+  <a href="https://gma-portfolio.vercel.app/?app=safari" title="Projects"><img src="assets/dock-safari.png" width="60" alt="Projects" /></a>
+  <a href="https://gma-portfolio.vercel.app/?app=vscode" title="My code"><img src="assets/dock-vs-code.png" width="60" alt="My code" /></a>
+  <a href="https://gma-portfolio.vercel.app/?app=photos" title="Photos"><img src="assets/dock-photos.png" width="60" alt="Photos" /></a>
+  <a href="https://gma-portfolio.vercel.app/?app=wallet" title="Certificates"><img src="assets/dock-wallet.png" width="60" alt="Certificates" /></a>
+  <a href="https://gma-portfolio.vercel.app/?app=appstore" title="Services"><img src="assets/dock-app-store.png" width="60" alt="Services" /></a>
+  <a href="https://gma-portfolio.vercel.app/?app=messages" title="Ask the assistant"><img src="assets/dock-messages.png" width="60" alt="Ask the assistant" /></a>
+  <a href="https://gma-portfolio.vercel.app/?app=terminal" title="Terminal"><img src="assets/dock-terminal.png" width="60" alt="Terminal" /></a>
+  <a href="https://gma-portfolio.vercel.app/?app=contacts" title="Contacts"><img src="assets/dock-contacts.png" width="60" alt="Contacts" /></a>
+  <a href="https://gma-portfolio.vercel.app/?app=mail" title="Write to me"><img src="assets/dock-mail.png" width="60" alt="Write to me" /></a>
 </p>
 
+<p align="center"><b><a href="https://gma-portfolio.vercel.app">Open my portfolio</a></b>. It works like a desktop, and each icon above opens a window in it.</p>
+
+I'm a software developer and video editor in Cebu, Philippines. I can build your product and cut the film that introduces it, so you brief one person instead of two. I'm available for projects.
+
+## Projects
+
+<a href="https://gma-portfolio.vercel.app/?app=safari&project=safetrack"><img src="assets/safetrack.webp" width="100%" alt="SafeTrack: shows parents where their child is, and when help is needed" /></a>
+
+[Case study](https://gma-portfolio.vercel.app/?app=safari&project=safetrack) | [Code](https://github.com/glykamarieee/SafeTrack)
+
+<a href="https://gma-portfolio.vercel.app/?app=safari&project=safetrack-watch"><img src="assets/watch.webp" width="100%" alt="SafeTrack Watch: hold the button or shake the wrist to call for help" /></a>
+
+[Case study](https://gma-portfolio.vercel.app/?app=safari&project=safetrack-watch) | [Code](https://github.com/glykamarieee/SafeTrack-Wear-Os)
+
+<a href="https://gma-portfolio.vercel.app/?app=safari&project=restocksense"><img src="assets/restocksense.webp" width="100%" alt="RestockSense: soap dispensers that say when they need a refill" /></a>
+
+[Case study](https://gma-portfolio.vercel.app/?app=safari&project=restocksense) | [Live site](https://restocksense.onrender.com) | [Code](https://github.com/glykamarieee/RestockSense)
+
+## What I work with
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg?v=095faa8b" />
-  <img src="assets/footer-light.svg?v=4d8a02ee" width="100%" alt="Thanks for stopping by" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/keys-dark.webp" />
+  <img src="assets/keys-light.webp" width="100%" alt="A keyboard with one key for each tool, in rows for frontend, mobile, backend, data and AI, devices, tools, design, video, and what I am learning now" />
 </picture>
+
+<details>
+<summary>The same list in words</summary>
+
+| | |
+| --- | --- |
+| **Frontend** | HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Motion, GSAP |
+| **Mobile** | Kotlin, React Native, Expo, Jetpack Compose, Wear OS, Material 3 |
+| **Backend** | Python, C#, Node.js, PHP, Java, Deno, FastAPI, Laravel, ASP.NET Core |
+| **Data and AI** | PostgreSQL, Supabase, MySQL, Cloud Firestore, scikit-learn, NumPy, Gemini API |
+| **Devices and maps** | C++, C, ESP32, Mapbox, Google Maps, Leaflet |
+| **Tools** | VS Code, Git, GitHub, Docker, Vercel, Render, XAMPP, Claude Code |
+| **Design** | Figma, Canva, Photoshop, Lightroom |
+| **Video** | Premiere Pro, DaVinci Resolve, CapCut, color grading, sound design |
+| **Filming** | Cinematic framing, composition, camera movement, B-roll, phone filming |
+| **Learning now** | After Effects, Blender, motion graphics |
+
+</details>
+
+## My year on GitHub
+
+Every day is a plot of land. The more I did that day, the taller the building.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/glykamarieee/glykamarieee/output/city-dark.svg" />
+  <img src="https://raw.githubusercontent.com/glykamarieee/glykamarieee/output/city-light.svg" width="100%" alt="My contributions this year drawn as a small city, with totals, commits and streaks" />
+</picture>
+
+## Say hello
+
+<p align="center">
+  <a href="mailto:glykamarie05@gmail.com"><img src="assets/btn-email.webp" height="46" alt="Email me" /></a>
+  <a href="tel:+639950356689"><img src="assets/btn-call.webp" height="46" alt="Call me" /></a>
+  <a href="https://www.instagram.com/glykamarieee/"><img src="assets/btn-instagram.webp" height="46" alt="Instagram: @glykamarieee" /></a>
+  <a href="https://www.instagram.com/gloxonaquest/"><img src="assets/btn-films.webp" height="46" alt="My films on Instagram: @gloxonaquest" /></a>
+  <a href="https://www.facebook.com/glykamarieee"><img src="assets/btn-facebook.webp" height="46" alt="Facebook: glykamarieee" /></a>
+</p>
+
+<p align="center"><img alt="Profile views" src="https://komarev.com/ghpvc/?username=glykamarieee&label=Views&color=57606a&style=flat-square" height="28" /></p>
