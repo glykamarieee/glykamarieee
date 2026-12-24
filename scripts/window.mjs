@@ -10,7 +10,7 @@ const browser = await chromium.launch({ channel: "chrome" });
 
 for (const theme of ["light", "dark"]) {
   const page = await browser.newPage({ viewport: { width: 1440, height: 900 }, colorScheme: theme, deviceScaleFactor: 2 });
-  await page.goto("https://gma-portfolio.vercel.app/?app=github", { waitUntil: "load", timeout: 60_000 });
+  await page.goto("https://glykamarie.com/?app=github", { waitUntil: "load", timeout: 60_000 });
   const pane = page.locator("[data-window]").first();
   await pane.locator("canvas").first().waitFor({ timeout: 30_000 });
   await page.waitForTimeout(7000); // the city takes a moment to rise
