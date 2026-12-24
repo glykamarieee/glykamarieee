@@ -1,5 +1,6 @@
-# Draws my last few months on GitHub as a small town every hour and
-# publishes it to the `output` branch, which the README links to.
+# Photographs the GitHub window of my portfolio every hour and publishes it
+# to the `output` branch, which the README links to. If a run fails, the last
+# picture stays.
 name: Profile
 
 on:
@@ -13,17 +14,16 @@ permissions:
   contents: write
 
 jobs:
-  generate:
+  photograph:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v5
 
-      - name: Draw the town
-        run: node scripts/city.mjs ${{ github.repository_owner }} dist
-        env:
-          # A personal access token sees private contributions, so the totals match the profile
-          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+      - run: npm install --no-save --no-package-lock playwright-core@1
+
+      - name: Photograph the window
+        run: node scripts/window.mjs dist
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
