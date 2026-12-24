@@ -1,47 +1,30 @@
-<!-- The city is redrawn every hour by .github/workflows/profile.yml. The other pictures are in assets/. -->
+<!-- The town is redrawn every hour by .github/workflows/profile.yml. The films are 3D scenes made with my own project screens. -->
 
-<a href="https://gma-portfolio.vercel.app"><img src="assets/hero.svg" width="100%" alt="Glyka Marie Amahan, software developer and video editor in Cebu, Philippines. A portrait that slides between typed code and a photo in front of the Cebu bridge." /></a>
+<a href="https://gma-portfolio.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/film/hero-still.webp" /><img src="assets/film/hero.webp" width="100%" alt="GLYKA in giant mango-yellow letters, with my projects standing in front: SafeTrack on a phone and a watch, NÚU Cafe, RestockSense, and a clapperboard that reads Glyka Marie Amahan, Cebu. Software developer and video editor." /></picture></a>
+
+I build the product, then cut the film that introduces it. You brief one person instead of two. I'm based in Cebu, Philippines, and available for projects.
+
+**[Walk around my portfolio](https://gma-portfolio.vercel.app)**. It works like a desktop, with windows you can open and move.
+
+## Things I made
 
 <p align="center">
-  <a href="https://gma-portfolio.vercel.app/?app=safari" title="Projects"><img src="assets/app-safari.png" width="60" alt="Projects" /></a>
-  <a href="https://gma-portfolio.vercel.app/?app=vscode" title="My code"><img src="assets/app-vs-code.png" width="60" alt="My code" /></a>
-  <a href="https://gma-portfolio.vercel.app/?app=photos" title="Photos"><img src="assets/app-photos.png" width="60" alt="Photos" /></a>
-  <a href="https://gma-portfolio.vercel.app/?app=wallet" title="Certificates"><img src="assets/app-wallet.png" width="60" alt="Certificates" /></a>
-  <a href="https://gma-portfolio.vercel.app/?app=appstore" title="Services"><img src="assets/app-app-store.png" width="60" alt="Services" /></a>
-  <a href="https://gma-portfolio.vercel.app/?app=messages" title="Ask the assistant"><img src="assets/app-messages.png" width="60" alt="Ask the assistant" /></a>
-  <a href="https://gma-portfolio.vercel.app/?app=terminal" title="Terminal"><img src="assets/app-terminal.png" width="60" alt="Terminal" /></a>
-  <a href="https://gma-portfolio.vercel.app/?app=contacts" title="Contacts"><img src="assets/app-contacts.png" width="60" alt="Contacts" /></a>
-  <a href="https://gma-portfolio.vercel.app/?app=mail" title="Write to me"><img src="assets/app-mail.png" width="60" alt="Write to me" /></a>
+  <a href="https://gma-portfolio.vercel.app/?app=safari&project=safetrack"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/film/safetrack-still.webp" /><img src="assets/film/safetrack.webp" width="412" alt="SafeTrack: shows parents where their child is. A pin moves through a small town in front of the app." /></picture></a>
+  <a href="https://gma-portfolio.vercel.app/?app=safari&project=safetrack-watch"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/film/watch-still.webp" /><img src="assets/film/watch.webp" width="412" alt="SafeTrack Watch: hold the button to call for help. The ring on the watch fills while ripples spread below it." /></picture></a>
+  <a href="https://gma-portfolio.vercel.app/?app=safari&project=nuu"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/film/nuu-still.webp" /><img src="assets/film/nuu.webp" width="412" alt="NÚU Cafe: a cafe website you walk into. A laptop between two bamboo columns plays the walk." /></picture></a>
+  <a href="https://gma-portfolio.vercel.app/?app=safari&project=restocksense"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/film/restocksense-still.webp" /><img src="assets/film/restocksense.webp" width="412" alt="RestockSense: soap that says when it needs a refill. The bottle empties and its light turns red." /></picture></a>
 </p>
 
-<p align="center"><b><a href="https://gma-portfolio.vercel.app">Open my portfolio</a></b>. It works like a desktop, and each icon above opens a window in it.</p>
+| | See it | Read it |
+| --- | --- | --- |
+| **SafeTrack** | [Case study](https://gma-portfolio.vercel.app/?app=safari&project=safetrack) | [Code](https://github.com/glykamarieee/SafeTrack) |
+| **SafeTrack Watch** | [Case study](https://gma-portfolio.vercel.app/?app=safari&project=safetrack-watch) | [Code](https://github.com/glykamarieee/SafeTrack-Wear-Os) |
+| **NÚU Cafe**, a design concept | [Case study](https://gma-portfolio.vercel.app/?app=safari&project=nuu), [live site](https://nuu-cafe.vercel.app) | [Code](https://github.com/glykamarieee/nuu) |
+| **RestockSense** | [Case study](https://gma-portfolio.vercel.app/?app=safari&project=restocksense), [live site](https://restocksense.onrender.com) | [Code](https://github.com/glykamarieee/RestockSense) |
 
-I'm a software developer and video editor in Cebu, Philippines. I can build your product and cut the film that introduces it, so you brief one person instead of two. I'm available for projects.
+## What I type with
 
-## Projects
-
-<a href="https://gma-portfolio.vercel.app/?app=safari&project=safetrack"><img src="assets/safetrack.webp" width="100%" alt="SafeTrack: shows parents where their child is, and when help is needed" /></a>
-
-[Case study](https://gma-portfolio.vercel.app/?app=safari&project=safetrack) | [Code](https://github.com/glykamarieee/SafeTrack)
-
-<a href="https://gma-portfolio.vercel.app/?app=safari&project=safetrack-watch"><img src="assets/watch.webp" width="100%" alt="SafeTrack Watch: hold the button or shake the wrist to call for help" /></a>
-
-[Case study](https://gma-portfolio.vercel.app/?app=safari&project=safetrack-watch) | [Code](https://github.com/glykamarieee/SafeTrack-Wear-Os)
-
-<a href="https://gma-portfolio.vercel.app/?app=safari&project=nuu"><img src="assets/nuu.webp" width="100%" alt="NÚU Cafe: walk into a bamboo hall and fill your own tray" /></a>
-
-[Case study](https://gma-portfolio.vercel.app/?app=safari&project=nuu) | [Live site](https://nuu-cafe.vercel.app) | [Code](https://github.com/glykamarieee/nuu)
-
-<a href="https://gma-portfolio.vercel.app/?app=safari&project=restocksense"><img src="assets/restocksense.webp" width="100%" alt="RestockSense: soap dispensers that say when they need a refill" /></a>
-
-[Case study](https://gma-portfolio.vercel.app/?app=safari&project=restocksense) | [Live site](https://restocksense.onrender.com) | [Code](https://github.com/glykamarieee/RestockSense)
-
-## What I work with
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/keys-dark.webp" />
-  <img src="assets/keys-light.webp" width="100%" alt="A keyboard with one key for each tool, in rows for frontend, mobile, backend, data and AI, devices, tools, design, video, and what I am learning now" />
-</picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/film/keys-still.webp" /><img src="assets/film/keys.webp" width="100%" alt="A keyboard with one key for each tool I use, in rows for frontend, mobile, backend, data and AI, devices, tools, design, video, and what I am learning now" /></picture>
 
 <details>
 <summary>The same list in words</summary>
@@ -54,21 +37,18 @@ I'm a software developer and video editor in Cebu, Philippines. I can build your
 | **Data and AI** | PostgreSQL, Supabase, MySQL, Cloud Firestore, scikit-learn, NumPy, Gemini API |
 | **Devices and maps** | C++, C, ESP32, Mapbox, Google Maps, Leaflet |
 | **Tools** | VS Code, Git, GitHub, Docker, Vercel, Render, XAMPP, Claude Code |
-| **Design** | Figma, Canva, Photoshop, Lightroom |
+| **Design** | Figma, Canva, Photoshop, Lightroom, Blender |
 | **Video** | Premiere Pro, DaVinci Resolve, CapCut, color grading, sound design |
 | **Filming** | Cinematic framing, composition, camera movement, B-roll, phone filming |
-| **Learning now** | After Effects, Blender, motion graphics |
+| **Learning now** | After Effects, motion graphics |
 
 </details>
 
-## My year on GitHub
+## The town my commits built
 
-Every day is a plot of land. The more I did that day, the taller the building.
+Each plot is one day. The more I did that day, the taller the building.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/glykamarieee/glykamarieee/output/city-dark.svg" />
-  <img src="https://raw.githubusercontent.com/glykamarieee/glykamarieee/output/city-light.svg" width="100%" alt="My contributions this year drawn as a small city, with totals, commits and streaks" />
-</picture>
+<img src="https://raw.githubusercontent.com/glykamarieee/glykamarieee/output/city.svg" width="100%" alt="My last few months on GitHub drawn as a small town, with this year's contributions, commits and streaks" />
 
 ## Say hello
 

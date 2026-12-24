@@ -1,4 +1,4 @@
-# Draws this year on GitHub as a small city (light + dark) every hour and
+# Draws my last few months on GitHub as a small town every hour and
 # publishes it to the `output` branch, which the README links to.
 name: Profile
 
@@ -19,7 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
-      - name: Draw the city (light + dark)
+      - name: Draw the town
         run: node scripts/city.mjs ${{ github.repository_owner }} dist
         env:
           # A personal access token sees private contributions, so the totals match the profile
