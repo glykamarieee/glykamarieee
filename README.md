@@ -24,7 +24,7 @@
 
 <br />
 
-<a href="https://glykamarie.com/?app=safari&project=nuu"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/film/nuu-still.webp" /><img src="assets/film/nuu.webp" width="424" align="left" alt="NÚU Cafe: scrolling walks you through the cafe" /></picture></a>
+<a href="https://glykamarie.com/?app=safari&project=nuu"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/film/nuu-still.webp" /><img src="assets/film/nuu.webp" width="424" align="left" alt="NÚU Cafe: scrolling walks you through the hall, then builds it from a bare floor" /></picture></a>
 <a href="https://glykamarie.com/?app=safari&project=nuu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/nuu-dark.webp" /><img src="assets/cards/nuu-light.webp" width="392" alt="NÚU Cafe: a cafe website you walk into, a design concept from 2026. Built with Next.js, React, TypeScript, Tailwind CSS, Blender and Python" /></picture></a>
 <p>&nbsp;<a href="https://nuu-cafe.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/live-dark.webp" /><img src="assets/buttons/live-light.webp" width="135" alt="Open the NÚU Cafe site" /></picture></a> <a href="https://github.com/glykamarieee/nuu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/code-dark.webp" /><img src="assets/buttons/code-light.webp" width="140" alt="Read the code of NÚU Cafe" /></picture></a></p>
 <br clear="all" />
