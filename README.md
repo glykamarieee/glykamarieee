@@ -24,6 +24,13 @@
 
 <br />
 
+<a href="https://glykamarie.com/?app=safari&project=queueai"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/film/queueai-still.webp" /><img src="assets/film/queueai.webp" width="424" align="left" alt="QueueAI: one button calls the next ticket, and after two priority tickets a regular one goes" /></picture></a>
+<a href="https://glykamarie.com/?app=safari&project=queueai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/queueai-dark.webp" /><img src="assets/cards/queueai-light.webp" width="392" alt="QueueAI: take a number, then wait where you like. An ongoing project, started in 2026. Built with Next.js, React, TypeScript, Tailwind CSS, Supabase, PostgreSQL, Vitest and Playwright" /></picture></a>
+<p>&nbsp;<a href="https://queueai-app.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/live-dark.webp" /><img src="assets/buttons/live-light.webp" width="135" alt="Open the QueueAI site" /></picture></a> <a href="https://github.com/glykamarieee/QueueAI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/code-dark.webp" /><img src="assets/buttons/code-light.webp" width="140" alt="Read the code of QueueAI" /></picture></a></p>
+<br clear="all" />
+
+<br />
+
 <a href="https://glykamarie.com/?app=safari&project=nuu"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/film/nuu-still.webp" /><img src="assets/film/nuu.webp" width="424" align="left" alt="NÚU Cafe: scrolling walks you through the hall, then builds it from a bare floor" /></picture></a>
 <a href="https://glykamarie.com/?app=safari&project=nuu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/nuu-dark.webp" /><img src="assets/cards/nuu-light.webp" width="392" alt="NÚU Cafe: a cafe website you walk into, a design concept from 2026. Built with Next.js, React, TypeScript, Tailwind CSS, Blender and Python" /></picture></a>
 <p>&nbsp;<a href="https://nuu-cafe.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/live-dark.webp" /><img src="assets/buttons/live-light.webp" width="135" alt="Open the NÚU Cafe site" /></picture></a> <a href="https://github.com/glykamarieee/nuu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/code-dark.webp" /><img src="assets/buttons/code-light.webp" width="140" alt="Read the code of NÚU Cafe" /></picture></a></p>
@@ -57,7 +64,7 @@
 | **IoT and robotics** | ESP32, Arduino, HX711 load cell, Tinkercad, robotics |
 | **Maps** | Mapbox, Google Maps, Leaflet |
 | **Cloud and deployment** | Vercel, Render, Docker, GitHub Actions, Expo EAS Build |
-| **Testing** | Jest, React Native Testing Library, pytest, JUnit |
+| **Testing** | Jest, Vitest, Playwright, React Native Testing Library, pytest, JUnit |
 | **Developer tools** | VS Code, Antigravity IDE, Git, GitHub, ESLint, XAMPP |
 | **Design and 3D** | Figma, Photoshop, Lightroom, Canva, Blender |
 | **Video editing** | Premiere Pro, DaVinci Resolve, CapCut, color grading, sound design |
