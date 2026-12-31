@@ -50,12 +50,15 @@
 | **Mobile and wearable** | React Native, Expo, Wear OS, Jetpack Compose, Material 3 |
 | **Backend** | Node.js, Deno, FastAPI, ASP.NET Core, Laravel, Supabase Edge Functions |
 | **Databases** | PostgreSQL, Supabase, MySQL, Cloud Firestore, row-level security |
-| **AI and machine learning** | Gemini API, OpenAI, Claude, MCP, prompt engineering, scikit-learn, NumPy, anomaly detection, model evaluation |
-| **IoT and hardware** | ESP32, HX711 load cell |
+| **AI and LLMs** | Gemini API, ChatGPT, Claude, MCP, RAG, LLM integration, streaming responses, model fallback, Ollama, OmniRoute |
+| **Machine learning** | scikit-learn, NumPy, Isolation Forest, anomaly detection, feature engineering, model evaluation |
+| **AI coding tools** | Claude Code, Codex, Antigravity |
+| **Networking** | Cisco Packet Tracer, routing and switching, VLANs, wireless networks |
+| **IoT and robotics** | ESP32, Arduino, HX711 load cell, Tinkercad, robotics |
 | **Maps** | Mapbox, Google Maps, Leaflet |
 | **Cloud and deployment** | Vercel, Render, Docker, GitHub Actions, Expo EAS Build |
 | **Testing** | Jest, React Native Testing Library, pytest, JUnit |
-| **Developer tools** | Git, GitHub, VS Code, Claude Code, ESLint, XAMPP |
+| **Developer tools** | VS Code, Antigravity IDE, Git, GitHub, ESLint, XAMPP |
 | **Design and 3D** | Figma, Photoshop, Lightroom, Canva, Blender |
 | **Video editing** | Premiere Pro, DaVinci Resolve, CapCut, color grading, sound design |
 | **Filming** | Cinematic framing, composition, camera movement, B-roll, phone filming |
